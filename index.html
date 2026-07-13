@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Math & Science Sandbox</title>
+    <style>
+        body { margin:0; background:#111; color:white; font-family:sans-serif; text-align:center; }
+        h1 { padding: 20px; font-size: 24px; color: #555; }
+        .menu { display:flex; justify-content:center; gap:20px; padding:20px; }
+        .game-btn { background:#222; color:#aaa; padding:15px 30px; border:2px solid #444; border-radius:8px; cursor:pointer; font-size:16px; font-weight:bold; }
+        .game-btn:hover { background:#333; color:white; border-color:#666; }
+        .game-container { width:90%; height:75vh; margin:0 auto; border:3px solid #222; border-radius:10px; overflow:hidden; background:#000; }
+        iframe { width:100%; height:100%; border:none; }
+    </style>
+</head>
+<body>
+
+    <h1>Calculator Tool Sandbox</h1>
+
+    <div class="menu">
+        <button class="game-btn" onclick="loadGame('https://github.io')">Tool A: Slope</button>
+        <button class="game-btn" onclick="loadGame('https://github.io')">Tool B: 1v1.LOL</button>
+        <button class="game-btn" onclick="loadGame('https://github.io')">Tool C: Papa's</button>
+    </div>
+
+    <div class="game-container">
+        <iframe id="arcade-screen" src="https://github.io"></iframe>
+    </div>
+
+    <script>
+        function loadGame(url) {
+            document.getElementById('arcade-screen').src = url;
+        }
+    </script>
+
+</body>
+</html>
